@@ -7,7 +7,7 @@ Parameters:
 Return Value:
 ```php
 {
-  status: 'success|fail',
-  data: { user_data } 
+    status: 'success|fail',
+    data: { user_data } 
 }
 ```
