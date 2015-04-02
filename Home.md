@@ -1,9 +1,8 @@
 # GantiRugi.com
 ## Requirements
-## Installation
-## Documentations
-### API
-### Web profile
-### Member Portal
-### Admin Portal
-### Connectors
+## Components
+1. API
+2. APIConnector
+3. Admin Portal
+4. User Portal
+5. Web Profile
